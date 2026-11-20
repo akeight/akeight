@@ -2,8 +2,8 @@
 <br/>
 
 💻 Software Engineering Student @ WGU<br/>
-🚀 Currently: Founding Engineer @ Todd<br/>
-📚 Focus: **Mobile Development**, **UX/UI**, **Product Engineering**, **AI/Machine Learning**<br/>
+🚀 Currently: Founding Engineer @ <a href="https://toddagriscience.com">Todd</a>, <a href="https://www.breakthroughtech.org/programs/#ai-program">Break Through Tech</a> AI Fellow, connoisseur of <a href="https://ocw.mit.edu">MIT OpenSoureWare</a><br/>
+📚 Learning: **Mobile Development**, **UX/UI**, **Product Engineering**, **AI/Machine Learning**<br/>
 🌱 Always exploring new tech and following fun<br/>
 ✨ Favorite mindset: "Everything is figure-outable" ☕<br/>
 
